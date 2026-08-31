@@ -1,0 +1,2 @@
+# Week-2-Retail-sales-visualization-Relationship-Analysis-Business-insights
+Exploratory Data Analysis (EDA) on the SampleSuperstore retail dataset using Python (Pandas, Seaborn, Matplotlib). Includes comprehensive data cleaning, bivariate and multivariate analysis, correlation heatmaps, sales vs. profit performance metrics, and actionable strategic growth recommendations for retail business optimization.
